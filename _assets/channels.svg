@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 48" fill="white" font-family="Arial,sans-serif" font-size="29" font-weight="bold" letter-spacing="-1.4">
+<text x="0" y="33" font-weight="500" stroke="white" stroke-width=".8">Google</text>
+<path d="M137 28C140 6 150 9 157 22S173 40 170 24S159 8 152 22S135 39 137 28Z" stroke="white" stroke-width="4" fill="none"/><text x="176" y="33" font-weight="500" stroke="white" stroke-width=".6">Meta</text>
+<text x="277" y="29">amazon</text><path d="M285 33Q316 45 348 33Q320 52 285 33M342 32L352 30L349 39L348 33Z"/>
+<path d="M424 14L448 9L452 40L420 35Z"/><path d="M427 16Q434 -7 440 14M432 14Q440 -6 443 13" fill="none" stroke="white" stroke-width="2"/><text x="455" y="33" font-style="italic">shopify</text>
+<path d="M601 6h7q1 8 10 9v6q-6 0-10-4v12a11 11 0 1 1-13-11v7a4 4 0 1 0 6 4Z"/><text x="620" y="33">TikTok</text><text x="733" y="33" font-size="32" font-style="italic" letter-spacing="-2">ebay</text></svg>
